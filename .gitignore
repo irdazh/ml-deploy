@@ -1,0 +1,4 @@
+# adding venv, pycache, and else
+.venv/
+__pycache__/
+
