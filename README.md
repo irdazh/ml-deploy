@@ -26,4 +26,8 @@ An ATM project from [ML mastery website](https://machinelearningmastery.com/a-pr
 2. Create the FastAPI app
 3. Run app --> app.main:app --reload
 4. Create the docker file
-5. 
+5. Build the docker --> docker build -t name-api . (dot)
+6. Run --> docker run -d -p 80:80 name-api
+7. Tag & Push to Docker Hub
+8. (Optionally) download the docker
+
