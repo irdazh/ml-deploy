@@ -1,20 +1,10 @@
 # ML Model Deployment
 
----
-title: ML Model Deployment
-emoji: 🏡
-colorFrom: indigo
-colorTo: green
-sdk: docker
-pinned: false
----
-
 <!-- 
 
 1. Problem, approach, tools, results, insights, deployment, conclusion, limitations & future work
 
  -->
-
 
 An ATM project from [ML mastery website](https://machinelearningmastery.com/a-practical-guide-to-deploying-machine-learning-models/), a practical guide on deploying ML models. 
 
