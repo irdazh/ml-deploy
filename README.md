@@ -26,13 +26,21 @@ Based on the website page, I followed these steps:
 2. Creating a REST API to serve predictions using FastAPI
 3. Containerizing the API using Docker
 
-Well, I have done those 3. Since it's simple, I rarely crossed any problem (?)
+Next, let's make things much spicier, with a todo list
+1. Streamlit UI 
+2. Dockerfile for HF space
+3. Upload there
 
-As for modeling step, here are some misc you might find it useful
+
+As for modeling step, here are some misc
+
 1. I did skip cleaning and EDA (hush, be quiet please)
 2. Only used 4 features: `['MedInc', 'AveRooms', 'AveOccup', 'HouseAge']` 
 2. A simple linear regression model and GB
 3. 80/20 data split with MSE and R2 evaluation metrics
+
+
+
 
 
 ## Tools
@@ -79,7 +87,7 @@ So, what I learnt
 3. git init --> code .gitignore
 4. code README.md
 5. mkdir app model notebook
-6. pip install
+6. python -m pip install
 
 ### Steps By
 1. Build a model
