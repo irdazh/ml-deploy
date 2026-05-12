@@ -83,11 +83,11 @@ So, what I learnt
 
 ### Initialization
 1. py -3.14 -m venv .venv
-2. source .venv/Scripts/activate
+2. source .venv/Scripts/activate --> which python
 3. git init --> code .gitignore
 4. code README.md
 5. mkdir app model notebook
-6. python -m pip install
+6. pip install uvicorn fastapi streamlit scikit-learn ipykernel joblib
 
 ### Steps By
 1. Build a model

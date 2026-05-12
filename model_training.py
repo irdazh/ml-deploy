@@ -3,6 +3,7 @@ import pandas as pd
 from sklearn.datasets import fetch_california_housing
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
+from sklearn.ensemble import GradientBoostingRegressor
 import pickle
 import os
 
@@ -23,6 +24,9 @@ X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_
 model = LinearRegression()
 model.fit(X_train, y_train)
 
+gb = GradientBoostingRegressor()
+gb.fit(X_train, y_train)
+
 # Create a 'model' folder to save the trained model
 os.makedirs('model', exist_ok=True)
 
@@ -30,4 +34,7 @@ os.makedirs('model', exist_ok=True)
 with open('model/linear_regression_model.pkl', 'wb') as f:
 	pickle.dump(model, f)
 
+with open('model/gradient_boosting_model.pkl', 'wb') as f:
+	pickle.dump(gb, f)
+	
 print("Model trained and saved successfully.")
