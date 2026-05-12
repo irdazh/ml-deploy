@@ -8,6 +8,10 @@
 
 An ATM project from [ML mastery website](https://machinelearningmastery.com/a-practical-guide-to-deploying-machine-learning-models/), a practical guide on deploying ML models. 
 
+![preview](/image/preview.png)
+
+Here's the link: https://irdazh-ml-deploy.hf.space 
+
 ## Problem 
 
 Well, I have done a lot of ML projects. 

@@ -39,11 +39,21 @@ with st.expander("Model Info"):
 
 # User inputs ['MedInc' 'AveRooms' 'AveOccup' 'HouseAge']
 st.markdown("### Input House Details")
+
+# make a column layout for inputs
+col1, col2 = st.columns(2)
+with col1:
+    med_inc = st.slider("Median Income (in tens of thousands)", min_value=0.0, max_value=15.0, step=0.1, value=3.0)
+    ave_rooms = st.number_input("Average Rooms per Household", min_value=0, step=1)
+with col2:
+    ave_occup = st.number_input("Average Occupants per Household", min_value=0, step=1)
+    house_age = st.number_input("House Age (in years)", min_value=0, step=1)
+
 input_data = {
-    'MedInc': st.slider("Median Income (in tens of thousands)", min_value=0.0, max_value=15.0, step=0.1, value=3.0),
-    'AveRooms': st.number_input("Average Rooms per Household", min_value=0, step=1),
-    'AveOccup': st.number_input("Average Occupants per Household", min_value=0, step=1),
-    'HouseAge': st.number_input("House Age (in years)", min_value=0, step=1)
+    'MedInc': med_inc,
+    'AveRooms': ave_rooms,
+    'AveOccup': ave_occup,
+    'HouseAge': house_age
 }
 
 
