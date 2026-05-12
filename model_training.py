@@ -12,7 +12,7 @@ df = data['data']
 target = data['target']
 
 # Select a few features
-selected_features = ['MedInc', 'AveRooms', 'AveOccup']
+selected_features = ['MedInc', 'AveRooms', 'AveOccup', 'HouseAge']
 X = df[selected_features]
 y = target
 

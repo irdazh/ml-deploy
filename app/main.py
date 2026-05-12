@@ -8,6 +8,7 @@ class InputData(BaseModel):
     MedInc: float
     AveRooms: float
     AveOccup: float
+    HouseAge: float
 
 # Initialize FastAPI app
 app = FastAPI(title="California Housing Price Prediction API")
@@ -21,7 +22,7 @@ with open(model_path, 'rb') as f:
 @app.post("/predict")
 def predict(data: InputData):
     # Convert input data to a format suitable for the model
-    input_features = [[data.MedInc, data.AveRooms, data.AveOccup]]
+    input_features = [[data.MedInc, data.AveRooms, data.AveOccup, data.HouseAge]]
     
     # Make prediction
     prediction = model.predict(input_features)

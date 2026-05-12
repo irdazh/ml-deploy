@@ -1,9 +1,79 @@
-# ML Models Deployment
-An ATM project from [ML mastery website](https://machinelearningmastery.com/a-practical-guide-to-deploying-machine-learning-models/)
+# ML Model Deployment
+
+<!-- 
+
+1. Problem, approach, tools, results, insights, deployment, conclusion, limitations & future work
+
+ -->
 
 
+An ATM project from [ML mastery website](https://machinelearningmastery.com/a-practical-guide-to-deploying-machine-learning-models/), a practical guide on deploying ML models. 
 
-## Initialization
+## Problem 
+
+Well, I have done a lot of ML projects. 
+
+However, most of the time, I only worked on getting the data cleaned, showing descriptive statistics and EDA, building and optimizing the model, then lastly, do some evaluation and model explanation. 
+
+I rarely deployed the model. At least before this point. 
+
+Therefore, now, let's have a proper baseline on deploying a model. We will use another boring dataset named `california housing` from Scikit-learn package. 
+
+## Approach
+
+Based on the website page, I followed these steps:
+1. Building an ML model with Scikit-learn
+2. Creating a REST API to serve predictions using FastAPI
+3. Containerizing the API using Docker
+
+Well, I have done those 3. Since it's simple, I rarely crossed any problem (?)
+
+As for modeling step, here are some misc you might find it useful
+1. I did skip cleaning and EDA (hush, be quiet please)
+2. Only used 4 features: `['MedInc', 'AveRooms', 'AveOccup', 'HouseAge']` 
+2. A simple linear regression model and GB
+3. 80/20 data split with MSE and R2 evaluation metrics
+
+
+## Tools
+
+As stated earlier,
+1. Scikit-learn
+2. FastAPI
+3. Docker
+
+## Results & Insights
+
+1. Pretty sure the data is cleaned already
+2. LR model got MSE: 0.6575 and R2: 0.4983
+3. GB model got MSE: 0.4507 and R2: 0.6560
+4. For simplicity, we will deploy LR model instead, although the R2 is way too low (LOL)
+
+## Deployment
+
+1. Following the tutorial, we will deploy them directly using FastAPI
+2. Then, make a Dockerfile so that i can be shipped somewhere else nicely
+
+## Conclusion
+
+So, what I learnt
+1. A simple model training using script
+2. Result in a not so good model, but well, that's enough for now
+3. Serving the model using FastAPI
+4. Containerization using Docker
+
+## Limitations & Future Work
+
+1. Well, we can complicate things using Streamlit UI right? 
+2. Then, we could also use Dockerization and put it into HF space, right? 
+3. Right?
+
+
+<div align="center"> *** </div>
+
+## Misc. 
+
+### Initialization
 1. py -3.14 -m venv .venv
 2. source .venv/Scripts/activate
 3. git init --> code .gitignore
@@ -11,17 +81,17 @@ An ATM project from [ML mastery website](https://machinelearningmastery.com/a-pr
 5. mkdir app model notebook
 6. pip install
 
-## Steps By
+### Steps By
 1. Build a model
 2. Create an API to server model predictions
 3. containerizing the API
 4. deploy to the cloud
 
 
-## Tech Stack
+### Tech Stack
 1. Scikit-learn, FastAPI, and Docker
 
-## Next Step
+### Next Step
 1. Run the scripts -->  python file.py
 2. Create the FastAPI app
 3. Run app --> app.main:app --reload
