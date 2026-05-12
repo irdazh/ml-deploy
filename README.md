@@ -1,5 +1,14 @@
 # ML Model Deployment
 
+---
+title: ML Model Deployment
+emoji: 🏡
+colorFrom: indigo
+colorTo: green
+sdk: docker
+pinned: false
+---
+
 <!-- 
 
 1. Problem, approach, tools, results, insights, deployment, conclusion, limitations & future work
@@ -27,10 +36,9 @@ Based on the website page, I followed these steps:
 3. Containerizing the API using Docker
 
 Next, let's make things much spicier, with a todo list
-1. Streamlit UI 
-2. Dockerfile for HF space
-3. Upload there
-
+1. Streamlit UI
+2. The more model the merrier 
+3. Dockerfile for HF space
 
 As for modeling step, here are some misc
 
@@ -38,9 +46,6 @@ As for modeling step, here are some misc
 2. Only used 4 features: `['MedInc', 'AveRooms', 'AveOccup', 'HouseAge']` 
 2. A simple linear regression model and GB
 3. 80/20 data split with MSE and R2 evaluation metrics
-
-
-
 
 
 ## Tools
