@@ -4,3 +4,5 @@ __pycache__/
 
 .env
 
+# big model such as random forest
+model/random_forest_model.pkl

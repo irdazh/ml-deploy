@@ -33,6 +33,7 @@ Next, let's make things much spicier, with a todo list
 1. Streamlit UI
 2. The more model the merrier 
 3. Dockerfile for HF space
+4. Separating the schema and functions into another file sounds good, but for now, it was way too complicated, no?
 
 As for modeling step, here are some misc
 
@@ -54,12 +55,13 @@ As stated earlier,
 1. Pretty sure the data is cleaned already
 2. LR model got MSE: 0.6575 and R2: 0.4983
 3. GB model got MSE: 0.4507 and R2: 0.6560
-4. For simplicity, we will deploy LR model instead, although the R2 is way too low (LOL)
+4. For simplicity, we will deploy LR model instead, although the R2 is way too low (LOL) -> Decided to deploy both models.
 
 ## Deployment
 
 1. Following the tutorial, we will deploy them directly using FastAPI
 2. Then, make a Dockerfile so that i can be shipped somewhere else nicely
+3. Sure, lastly, hosted it via Hugging Face space
 
 ## Conclusion
 
@@ -71,10 +73,8 @@ So, what I learnt
 
 ## Limitations & Future Work
 
-1. Well, we can complicate things using Streamlit UI right? 
-2. Then, we could also use Dockerization and put it into HF space, right? 
-3. Right?
-
+1. Uhm, maybe just host the model in HF and call it using API things? Can't you do that? Hohoho. Just like when we do chatbot-ai thingies?
+2. It's just a prototype, but nevertheless. LOL. 
 
 <div align="center"> *** </div>
 
